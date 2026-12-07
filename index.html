@@ -37,9 +37,15 @@
       <strong>Samstag, 11.09.2027</strong> · Herrenteich 1, 68766 Hockenheim<br>
       Einlass 16:00 · Beginn 17:00
     </p>
-    <p class="facts">Vorverkauf 20 € (folgt in Kürze) · Restkarten an der Abendkasse</p>
+    <p class="facts">
+      <span data-presale="pre">Vorverkauf ab 18.12.2026, 16:30 Uhr · 20 € · Restkarten an der Abendkasse</span>
+      <span data-presale="live" hidden>Vorverkauf 20 € · Restkarten an der Abendkasse</span>
+    </p>
     <div class="cta-row">
-      <a class="btn" href="#tickets">Tickets sichern</a>
+      <a class="btn" href="#tickets">
+        <span data-presale="pre">Tickets ab 18.12.</span>
+        <span data-presale="live" hidden>Tickets sichern</span>
+      </a>
     </div>
   </div>
 </section>
@@ -95,7 +101,20 @@
   <div class="container">
     <h2>Tickets</h2>
     <p class="vibe-text">Keine normale Veranstaltung, das ist eine Vibes-Institution. Klein, fein, handgemacht – echte Atmosphäre, kein anonymer Massenauflauf.</p>
-    <p style="margin-top:1.5rem;">Vorverkauf startet in Kürze über Eventfrog, Preis wie gehabt 20 €. Link folgt hier, sobald der Ticketshop steht. Was am Einlasstag noch übrig ist, gibt's an der Abendkasse.</p>
+    <div data-presale="pre">
+      <p style="margin-top:1.5rem;">Der Vorverkauf startet am <strong>Freitag, 18. Dezember 2026, um 16:30 Uhr</strong> über Eventfrog. Preis wie gehabt 20 €. Was am Einlasstag noch übrig ist, gibt's an der Abendkasse.</p>
+      <noscript>
+        <div class="cta-row">
+          <a class="btn" href="https://eventfrog.de/beton_bash" target="_blank" rel="noopener">Tickets bei Eventfrog</a>
+        </div>
+      </noscript>
+    </div>
+    <div data-presale="live" hidden>
+      <p style="margin-top:1.5rem;">Der Vorverkauf läuft über Eventfrog, Preis wie gehabt 20 €. Was am Einlasstag noch übrig ist, gibt's an der Abendkasse.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://eventfrog.de/beton_bash" target="_blank" rel="noopener">Tickets bei Eventfrog</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -118,6 +137,21 @@
 <div class="lightbox" id="lightbox">
   <img src="" alt="" id="lightbox-img">
 </div>
+
+<script>
+  (function () {
+    var launch = new Date('2026-12-18T16:30:00+01:00').getTime();
+    function update() {
+      var live = Date.now() >= launch;
+      document.querySelectorAll('[data-presale]').forEach(function (el) {
+        el.hidden = (el.getAttribute('data-presale') === 'live') !== live;
+      });
+    }
+    update();
+    var wait = launch - Date.now();
+    if (wait > 0 && wait < 2147483647) setTimeout(update, wait);
+  })();
+</script>
 
 <script>
   var gallery = document.getElementById('gallery');
