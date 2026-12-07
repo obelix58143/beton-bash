@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GCKK e.V.//Beton Bash//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vorverkauf-beton-bash-2027@beton-bash.de
+DTSTAMP:20261207T000000Z
+DTSTART:20261218T153000Z
+DTEND:20261218T160000Z
+SUMMARY:Beton Bash 2027 – Vorverkaufsstart
+DESCRIPTION:Der Vorverkauf für das Beton Bash 2027 startet um 16:30 Uhr. Tickets: https://eventfrog.de/beton_bash
+URL:https://eventfrog.de/beton_bash
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vorverkauf Beton Bash startet gleich
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
