@@ -10,20 +10,22 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 
 <header class="site-header">
   <div class="container">
-    <a class="brand" href="/">BETON<span>BASH</span></a>
-    <nav class="site-nav">
+    <a class="brand" href="/" aria-label="Beton Bash – Startseite">BETON<span>BASH</span></a>
+    <nav class="site-nav" aria-label="Hauptnavigation">
       <a href="#lineup">Line-up</a>
       <a href="#anfahrt">Anfahrt</a>
       <a href="#tickets">Tickets</a>
       <a href="#impressionen">Impressionen</a>
-      <a href="#downloads">Downloads</a>
       <a href="https://gckk.de">GCKK</a>
     </nav>
   </div>
 </header>
+
+<main id="inhalt">
 
 <section class="hero">
   <div class="container">
@@ -74,11 +76,19 @@
   </div>
 </section>
 
+<section id="festival">
+  <div class="container">
+    <h2>Das Festival</h2>
+    <p>Beton Bash ist unser Open-Air in Hockenheim: Bands auf einer Betonpiste am Herrenteich, veganes Essen, klein, fein, handgemacht. Angefangen hat es als private Feier nur für geladene Gäste. Das kam so gut an, dass wir es öffentlich gemacht haben – 2027 ist die dritte öffentliche Auflage.</p>
+    <p>Organisiert wird es vom GCKK e.V. aus Ketsch. Aufbau, Technik und Küche macht die Crew selbst – <a href="https://gckk.de/team.html">hier steht, wer das ist</a>.</p>
+  </div>
+</section>
+
 <section id="anfahrt">
   <div class="container">
     <h2>Anfahrt</h2>
     <p style="color:var(--muted)">Herrenteich 1, 68766 Hockenheim.</p>
-    <div class="venue-map" id="map-container">
+    <div class="venue-map" id="map-container" role="region" aria-label="Anfahrtskarte">
       <div class="venue-map-placeholder" id="map-placeholder">
         <p>Karte wird erst nach Klick von OpenStreetMap geladen (kein Cookie, aber eine externe Anfrage).</p>
         <button type="button" class="btn" id="load-map-btn">Karte anzeigen</button>
@@ -86,6 +96,37 @@
     </div>
     <div class="cta-row">
       <a class="btn" href="https://www.google.com/maps/search/?api=1&query=49.342204573333866,8.479844550760339" target="_blank" rel="noopener">In Google Maps öffnen</a>
+    </div>
+  </div>
+</section>
+
+<section id="infos">
+  <div class="container">
+    <h2>Gut zu wissen</h2>
+    <div class="info-grid">
+      <div class="card">
+        <h3>Parken</h3>
+        <p>Direkt auf dem Platz, mit ausreichend Parkplätzen und Ausweichfläche.</p>
+      </div>
+      <div class="card">
+        <h3>Kinder</h3>
+        <p>Erlaubt in Begleitung von Erziehungsberechtigten. Bitte an Gehörschutz denken.</p>
+      </div>
+      <div class="card">
+        <h3>Zelten &amp; Übernachten</h3>
+        <p>Zelten ist leider nicht möglich. Schreib uns, vielleicht haben wir Übernachtungsideen. Das nächste Hotel ist der Johanneshof in Hockenheim.</p>
+      </div>
+      <div class="card">
+        <h3>Barrierefreiheit</h3>
+        <p>Alles ist ebenerdig, bis auf den Toilettenwagen. Die fest installierten ebenerdigen Toiletten sind leider sehr eng und für Rollstuhlfahrer ungeeignet. Wenn wir etwas möglich machen können, melde dich gern vorab: <a href="mailto:tickets@gckk.de">tickets@gckk.de</a></p>
+      </div>
+      <div class="card">
+        <h3>Bezahlen</h3>
+        <p>Bar, und für Essen und Getränke auch mit Karte.</p>
+      </div>
+    </div>
+    <div class="cta-row">
+      <a class="btn" href="mailto:kontakt@gckk.de">Fragen? Schreib uns</a>
     </div>
   </div>
 </section>
@@ -118,6 +159,35 @@
   </div>
 </section>
 
+<section id="rueckblick">
+  <div class="container">
+    <h2>Rückblick 2026</h2>
+    <div class="info-grid">
+      <div class="card">
+        <h3>Datum</h3>
+        <p>Samstag, 29.08.2026</p>
+      </div>
+      <div class="card">
+        <h3>Gäste</h3>
+        <p>Rund 97</p>
+      </div>
+      <div class="card">
+        <h3>Bands</h3>
+        <p>Fünf</p>
+      </div>
+    </div>
+    <ul class="lineup-list" style="margin-top:1.5rem;">
+      <li><span class="band">Gouge</span></li>
+      <li><span class="band">Wave Off</span></li>
+      <li><span class="band">Chocolate Stash</span></li>
+      <li><span class="band">Truth Grip</span></li>
+      <li><span class="band">Bastard of Young</span></li>
+    </ul>
+    <p class="vibe-text" style="margin-top:1.5rem;">„Für uns war es das stressigste Jahr bisher – aber auch das mit den meisten Learnings", sagt Nikolas Martin, 1. Vorsitzender des GCKK.</p>
+    <p>Kurzer Regen, lange gute Laune. Den ganzen Bericht gibt's auf <a href="https://gckk.de/presse.html#pressemitteilungen">gckk.de</a>.</p>
+  </div>
+</section>
+
 <section id="impressionen">
   <div class="container">
     <h2>Impressionen</h2>
@@ -134,7 +204,7 @@
   </div>
 </section>
 
-<div class="lightbox" id="lightbox">
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Bildansicht – Escape zum Schließen" tabindex="-1">
   <img src="" alt="" id="lightbox-img">
 </div>
 
@@ -157,18 +227,43 @@
   var gallery = document.getElementById('gallery');
   var lightbox = document.getElementById('lightbox');
   var lightboxImg = document.getElementById('lightbox-img');
+  var lastFocus = null;
+
+  Array.prototype.forEach.call(gallery.querySelectorAll('img'), function (img) {
+    img.tabIndex = 0;
+    img.setAttribute('role', 'button');
+    img.setAttribute('aria-label', img.alt + ' – vergrößern');
+  });
+
+  function openLightbox(img) {
+    lastFocus = document.activeElement;
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt;
+    lightbox.classList.add('is-open');
+    lightbox.focus();
+  }
+
+  function closeLightbox() {
+    lightbox.classList.remove('is-open');
+    lightboxImg.src = '';
+    if (lastFocus) lastFocus.focus();
+  }
 
   gallery.addEventListener('click', function (e) {
-    if (e.target.tagName === 'IMG') {
-      lightboxImg.src = e.target.src;
-      lightboxImg.alt = e.target.alt;
-      lightbox.classList.add('is-open');
+    if (e.target.tagName === 'IMG') openLightbox(e.target);
+  });
+
+  gallery.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.tagName === 'IMG') {
+      e.preventDefault();
+      openLightbox(e.target);
     }
   });
 
-  lightbox.addEventListener('click', function () {
-    lightbox.classList.remove('is-open');
-    lightboxImg.src = '';
+  lightbox.addEventListener('click', closeLightbox);
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && lightbox.classList.contains('is-open')) closeLightbox();
   });
 </script>
 
@@ -192,16 +287,11 @@
   });
 </script>
 
-<section id="downloads">
-  <div class="container">
-    <h2>Downloads zum Selberdrucken</h2>
-    <p style="color:var(--muted)">Flyer, Poster und Sticker für 2027 kommen, sobald Artwork und Line-up stehen.</p>
-  </div>
-</section>
+</main>
 
 <footer class="site-footer">
   <div>
-    <a href="#" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.instagram.com/beton_bash_festival/" target="_blank" rel="noopener">Instagram</a>
     <a href="mailto:kontakt@gckk.de">E-Mail</a>
   </div>
   <p>&copy; 2026 GCKK e.V. · <a href="https://gckk.de/impressum.html">Impressum</a> · <a href="https://gckk.de/datenschutz.html">Datenschutz</a></p>

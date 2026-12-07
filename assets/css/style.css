@@ -5,6 +5,7 @@
   --muted: #b8b0a0;
   --yellow: #f2d200;
   --magenta: #c22ea3;
+  --magenta-text: #e65cc8;
   --border: #333029;
 }
 
@@ -13,6 +14,37 @@
 html { scroll-behavior: smooth; }
 
 [hidden] { display: none !important; }
+
+html { scroll-padding-top: 5.5rem; }
+
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -4rem;
+  z-index: 1000;
+  background: var(--yellow);
+  color: #111;
+  font-weight: 900;
+  padding: 0.6rem 1rem;
+  text-decoration: none;
+}
+
+.skip-link:focus { top: 0.5rem; color: #111; }
+
+:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 3px;
+}
+
+.lightbox:focus { outline: none; }
+
+nav.site-nav a { display: inline-block; padding: 0.5rem 0.25rem; }
+footer.site-footer a { display: inline-block; padding: 0.4rem 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
 
 body {
   margin: 0;
@@ -23,7 +55,7 @@ body {
 }
 
 a { color: var(--yellow); }
-a:hover { color: var(--magenta); }
+a:hover { color: var(--magenta-text); }
 
 .container {
   max-width: 1000px;
@@ -173,7 +205,7 @@ section h2 {
 
 .info-grid .card h3 {
   margin: 0 0 0.5rem;
-  color: var(--magenta);
+  color: var(--magenta-text);
   text-transform: uppercase;
   font-size: 0.95rem;
   letter-spacing: 0.05em;
