@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:vorverkauf-beton-bash-2027@beton-bash.de
-DTSTAMP:20261207T000000Z
-DTSTART:20261218T153000Z
-DTEND:20261218T160000Z
+DTSTAMP:20261214T000000Z
+DTSTART:20270214T113000Z
+DTEND:20270214T120000Z
 SUMMARY:Beton Bash 2027 – Vorverkaufsstart
-DESCRIPTION:Der Vorverkauf für das Beton Bash 2027 startet um 16:30 Uhr. Tickets: https://eventfrog.de/beton_bash
+DESCRIPTION:Der Vorverkauf für das Beton Bash 2027 startet um 12:30 Uhr. Tickets: https://eventfrog.de/beton_bash
 URL:https://eventfrog.de/beton_bash
 BEGIN:VALARM
 ACTION:DISPLAY
